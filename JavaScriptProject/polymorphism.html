@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 3. Polymorphism
+        // console.log("--- 3. Polymorphism ---");
+        let parrot = {
+            sound: function () { console.log("Parrot speaks"); }
+        };
+        let dog = {
+            sound: function () { console.log("Dog barks"); }
+        };
+        let animals = [parrot, dog];
+        animals.forEach(a => a.sound());
+    </script>
+</body>
+
+</html>

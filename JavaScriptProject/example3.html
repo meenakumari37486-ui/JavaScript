@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Names</h1>
+    <h3 id="stu_collection"></h3>
+    <script>
+        let name = "";
+        let i = 0;
+        let student_names = ["Meena", "shivam", "ashwini", "seema", "nandini"];
+        while (i < student_names.length)
+        {
+            name += student_names[i] + "<br>";
+            i++;
+        }
+        document.getElementById("stu_collection").innerHTML = name;
+    </script>
+</body>
+</html>

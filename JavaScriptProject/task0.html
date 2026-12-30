@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+    document.querySelector('form').onsubmit = () => {
+    //create new item for list
+    const li = document.createElement('li');
+    li.innerHTML = document.querySelector('#task').value;
+
+    //add new item to list
+    document.querySelector('#tasks').append(li);
+
+    //clear input field
+    document.querySelector('#task').value = '';
+
+    //stop form from submitting
+    return false;
+    };
+    });
+    </script>
+    <title>Tasks</title>
+</head>
+
+<body>
+
+    <h1>Tasks</h1>
+    <ul id="tasks">
+    </ul>
+
+    <form>
+        <input id="task" autocomplete="off" placeholder="New task" type="text">
+        <input type="submit">
+    </form>
+</body>
+
+</html>

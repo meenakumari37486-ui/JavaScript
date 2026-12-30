@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. Inheritance
+        //  console.log("--- 1. Inheritance ---");
+        class Father {
+            property() {
+                console.log("House and money");
+            }
+        }
+        class Son extends Father {
+            study() {
+                console.log("Son is studying");
+            }
+        }
+        let son1 = new Son();
+        son1.property();
+        son1.study();
+    </script>
+</body>
+
+</html>

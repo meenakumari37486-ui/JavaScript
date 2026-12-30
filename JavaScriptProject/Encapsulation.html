@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 2. Encapsulation
+        // console.log("--- 2. Encapsulation ---");
+        function Bank() {
+            let balance = 1000;
+            this.deposit = function (amount) {
+                balance += amount;
+            };
+            this.showBalance = function () {
+                console.log(balance);
+            };
+        }
+        let bank1 = new Bank();
+        bank1.deposit(500);
+        bank1.showBalance();
+    </script>
+</body>
+
+</html>

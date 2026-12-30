@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', function()
+        // addEventListener:-It tells JavaScript to execute a function when a particular event happens,
+        // 'DOMContentLoaded':- event that happens when the HTML document has been completely loaded
+        // function:- It contains the code that should execute after the event.
+
+        {
+            document.querySelectorAll('.colorchange').forEach(function(button){
+            // querySelectorAll:- Selects "all HTML elements" that match a CSS selector.
+            // .forEach:-loop through each element in a collection.
+
+            button.onclick=function(){
+            // onclick:- is an event handler.
+
+                document.querySelector('#hello').style.color=button.dataset.color;
+                // querySelector() :-selects the "first HTML element "matching the CSS selector.
+                // dataset:- is a JavaScript property used to access custom HTML attributes that start with "data."
+
+            };
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1 id="hello">Hello</h1>
+    <button class="colorchange" data-color="red">RED</button>
+    <button class="colorchange" data-color="blue">Blue</button>
+    <button class="colorchange" data-color="green">GREEN</button>
+</body>
+</html>

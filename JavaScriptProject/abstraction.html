@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 4. Abstraction
+        //console.log("--- 4. Abstraction ---");
+        function Car() {
+            let startEngine = function () {
+                console.log("Engine started secretly");
+            };
+            this.start = function () {
+                startEngine();
+                console.log("Car is running");
+            };
+        }
+        let car1 = new Car();
+        car1.start();
+    </script>
+</body>
+
+</html>
